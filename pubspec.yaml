@@ -22,7 +22,7 @@ dependencies:
   intl: ^0.18.1
   image_picker: ^1.0.4
   shared_preferences: ^2.2.2
-  google_fonts: ^6.1.0
+  google_fonts: ^8.2.0
   flutter_svg: ^2.0.9
 
 dev_dependencies:
